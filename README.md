@@ -6,6 +6,8 @@
 
 تطبيق هادئ يعمل دون إنترنت لمتابعة عباداتك وعاداتك اليومية: الصلوات والسنن والأذكار والقرآن.
 
+### [🌐 الموقع الرسمي: mudawama-download.vercel.app](https://mudawama-download.vercel.app)
+
 ### [⬇️ تحميل التطبيق (APK)](https://github.com/mahm0udnasr/mudawama-releases/releases/latest/download/mudawama.apk)
 
 </div>
